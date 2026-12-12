@@ -17,6 +17,6 @@ jobs:
       - name: Install dependencies
         run: pip install pytest ruff numpy
       - name: Lint test suite
-        run: ruff check tests
+        run: ruff check .
       - name: Verify all implementations
         run: pytest -v

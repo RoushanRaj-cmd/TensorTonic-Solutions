@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def hinge_loss(y_true, y_score, margin=1.0, reduction="mean") -> float:
     """
     y_true: 1D array of {-1,+1}
