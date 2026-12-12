@@ -10,19 +10,9 @@ From-scratch NumPy and Python implementations of foundational machine learning o
 
 ## Architecture & Verification Flow
 
-```mermaid
----
-config:
-  flowchart:
-    htmlLabels: false
-    padding: 18
----
-flowchart TB
-    OPT["Optimizers\nAdam & AdaGrad"] --> TEST["Pytest Verification\ntests/test_solutions.py"]
-    LOSS["Loss Functions\nCE / Hinge / Huber / MSE"] --> TEST
-    NLP["NLP Primitives\nPerplexity / BoW / Chunk"] --> TEST
-    TEST --> CI["GitHub Actions CI\nRuff + Pytest"]
-```
+<p align="center">
+  <img src="docs/architecture.svg" alt="TensorTonic Verification Flow" width="100%" />
+</p>
 
 ---
 
