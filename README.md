@@ -11,11 +11,17 @@ From-scratch NumPy and Python implementations of foundational machine learning o
 ## Architecture & Verification Flow
 
 ```mermaid
+---
+config:
+  flowchart:
+    htmlLabels: false
+    padding: 18
+---
 flowchart TB
-    OPT["Optimizers<br/>Adam · AdaGrad"] --> TEST["Pytest Numerical Suite<br/>tests/test_solutions.py"]
-    LOSS["Loss Functions<br/>CE · Hinge · Huber · MSE"] --> TEST
-    NLP["NLP & RAG Primitives<br/>Perplexity · BoW · Chunking"] --> TEST
-    TEST --> CI["GitHub Actions CI<br/>Ruff + Pytest on Push"]
+    OPT["Optimizers\nAdam & AdaGrad"] --> TEST["Pytest Verification\ntests/test_solutions.py"]
+    LOSS["Loss Functions\nCE / Hinge / Huber / MSE"] --> TEST
+    NLP["NLP Primitives\nPerplexity / BoW / Chunk"] --> TEST
+    TEST --> CI["GitHub Actions CI\nRuff + Pytest"]
 ```
 
 ---
